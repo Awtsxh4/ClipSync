@@ -1,0 +1,7 @@
+{
+  "name": "ClipSync",
+  "description": "A minimalist, privacy-first clipboard sync experience and seamless cross-platform functionality",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
